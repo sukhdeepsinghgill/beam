@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+build/
+*.egg-info/
+.beam-cache/
+benchmarks/**/field.brb
+benchmarks/**/scratch/
+examples/beam_data/
+examples/beam_results/figures/
+examples/nbexec.log
+*.brb
+*.blmcoef
+.ipynb_checkpoints/

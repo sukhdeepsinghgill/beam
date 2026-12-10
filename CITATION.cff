@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use beam, please cite the paper below."
+type: software
+title: "beam: fast estimator of the angular multipoles of the redshift-space bispectrum"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/sukhdeepsinghgill/beam"
+authors:
+  - family-names: Gill
+    given-names: Sukhdeep Singh
+preferred-citation:
+  type: article
+  title: "Brisk estimator for the angular multipoles of the redshift space bispectrum"
+  authors:
+    - family-names: Gill
+      given-names: Sukhdeep Singh
+    - family-names: Bharadwaj
+      given-names: Somnath
+  journal: "Physical Review D"
+  volume: 111
+  start: 043507
+  year: 2025
+  doi: "10.1103/PhysRevD.111.043507"
+  url: "https://arxiv.org/abs/2405.14513"
